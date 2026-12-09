@@ -1,0 +1,4 @@
+/* El atributo HTML hidden debe prevalecer sobre reglas de diseño como grid. */
+[hidden] {
+  display: none !important;
+}

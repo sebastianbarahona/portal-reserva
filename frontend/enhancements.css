@@ -1,0 +1,18 @@
+.subheading { margin-top: 28px; }
+.one-filter { grid-template-columns: minmax(0, 1fr) auto; }
+.reservation-meta, .month-detail { color: var(--muted); font-size: .88rem; }
+.month-details { display: grid; gap: 3px; width: 100%; margin-top: 8px; text-align: left; }
+.month-detail { display: block; line-height: 1.2; }
+.month-day { justify-content: flex-start; }
+.month-day .month-details { margin-top: auto; }
+.month-day.has-reservations { cursor: default; }
+.auditorium small { display: block; color: var(--muted); margin-top: 5px; }
+.auditorium .occupied { display: block; margin-top: 6px; }
+.capacity-input { max-width: 140px; }
+.swatch.unavailable { background: #e4e7e7; border-color: #aeb6b5; }
+.agenda-slot.unavailable { background: #e4e7e7; color: #596461; border: 1px solid #aeb6b5; }
+.slot.unavailable { background: #e4e7e7; color: #596461; border: 1px solid #aeb6b5; }
+.month-detail.completed { text-decoration: line-through; opacity: .72; }
+.danger { background: var(--danger); }
+.danger:hover { background: #8e1c13; }
+@media (max-width: 560px) { .one-filter { grid-template-columns: 1fr; } }
